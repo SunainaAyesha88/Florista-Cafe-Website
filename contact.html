@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Florista Café Pakistan</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <header class="site-header">
+    <div class="navbar">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-wordmark">Florista</span>
+        <span class="brand-sub">CAFÉ</span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="menu.html">Menu</a>
+        <a href="florista.html">Florista</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Page Heading -->
+    <section class="section-cream page-banner">
+      <div class="container">
+        <p class="eyebrow"><span class="dot">&bull;</span> Get in Touch</p>
+        <h1>Visit us or send an order</h1>
+        <p>
+          Stop by either of our Pakistani branches for coffee, brunch, cakes, and fresh bouquets, or write to us using the form below.
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact Details & Form -->
+    <section class="section-cream">
+      <div class="container">
+        <div class="contact-layout">
+
+          <!-- Left Box: Café Information -->
+          <div class="contact-box">
+            <h2>Contact Details</h2>
+            <p class="contact-note">
+              Call or WhatsApp us directly for same-day bouquets or cake pickups before 1:00 PM.
+            </p>
+
+            <div class="contact-detail">
+              <strong>Phone / WhatsApp</strong>
+              <a href="tel:+923004589210">+92 300 4589210</a>
+            </div>
+
+            <div class="contact-detail">
+              <strong>Email</strong>
+              <a href="mailto:hello@floristacafe.pk">hello@floristacafe.pk</a>
+            </div>
+
+            <div class="contact-detail">
+              <strong>Islamabad Branch</strong>
+              Street 14, F-7 Markaz, Islamabad, 44000
+            </div>
+
+            <div class="contact-detail">
+              <strong>Lahore Branch</strong>
+              MM Alam Road, Gulberg III, Lahore, 54660
+            </div>
+          </div>
+
+          <!-- Right Box: Contact Form -->
+          <div class="contact-box" id="contact-form-box">
+            <h2>Send a Message</h2>
+            <form class="contact-form" action="#" method="post">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+              <label for="topic">What can we help with?</label>
+              <select id="topic" name="topic">
+                <option value="bouquet">Order a fresh bouquet</option>
+                <option value="cake">Order a homemade cake</option>
+                <option value="brunch">Brunch / table inquiry</option>
+                <option value="other">General question</option>
+              </select>
+
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Write your message or pickup time..."></textarea>
+
+              <button type="submit" class="btn btn-dark">Send Message</button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Branches Section -->
+    <section class="section-cream" id="branches">
+      <div class="container">
+        <p class="eyebrow"><span class="dot">&bull;</span> Branches</p>
+
+        <div class="branches-grid">
+          <div class="branch-card branch-light">
+            <h3>Islamabad</h3>
+            <p class="branch-address">
+              <strong>Street 14, F-7 Markaz</strong><br>
+              <span>Islamabad, 44000</span>
+            </p>
+
+            <div class="branch-hours">
+              <div class="branch-hour-row">
+                <span>Mon – Fri</span>
+                <strong>8:00 AM – 11:00 PM</strong>
+              </div>
+              <div class="branch-hour-row">
+                <span>Sat – Sun</span>
+                <strong>9:00 AM – 11:30 PM</strong>
+              </div>
+              <div class="branch-hour-row">
+                <span>Florist's</span>
+                <strong>9:00 AM – 10:00 PM</strong>
+              </div>
+            </div>
+
+            <div class="tag-list">
+              <span class="tag">Selected coffee</span>
+              <span class="tag">Florist's</span>
+              <span class="tag">Brunch</span>
+              <span class="tag">Cakes</span>
+            </div>
+          </div>
+
+          <div class="branch-card branch-dark">
+            <h3>Lahore</h3>
+            <p class="branch-address">
+              <strong>MM Alam Road, Gulberg III</strong><br>
+              <span>Lahore, 54660</span>
+            </p>
+
+            <div class="branch-hours">
+              <div class="branch-hour-row">
+                <span>Mon – Fri</span>
+                <strong>8:30 AM – 11:00 PM</strong>
+              </div>
+              <div class="branch-hour-row">
+                <span>Sat – Sun</span>
+                <strong>9:00 AM – 11:30 PM</strong>
+              </div>
+            </div>
+
+            <div class="tag-list">
+              <span class="tag">Selected coffee</span>
+              <span class="tag">Bouquets and potted flowers</span>
+              <span class="tag">Cakes</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <a href="index.html" class="brand-logo">
+          <span class="brand-wordmark">Florista</span>
+          <span class="brand-sub">CAFÉ</span>
+        </a>
+
+        <div class="footer-links">
+          <a href="menu.html">Menu</a>
+          <a href="florista.html">Florista</a>
+          <a href="contact.html">Contact</a>
+          <a href="about.html">About</a>
+        </div>
+
+        <p class="footer-copy">&copy; 2026 Florista Café Pakistan. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
